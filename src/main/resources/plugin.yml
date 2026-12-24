@@ -1,0 +1,19 @@
+name: ChunkLoad
+main: ru.tomsk.chunkload.ChunkLoadPlugin
+version: 1.0.0
+description: Прогрузка чанков кругом вокруг игрока
+author: ChunkLoad
+
+commands:
+  chunkload:
+    description: Прогрузить круг чанков вокруг игрока
+    usage: /<command> <радиус> | status | clear | reload
+    aliases: [cl, loadchunks]
+
+permissions:
+  chunkload.use:
+    description: Использование /chunkload <радиус> и /chunkload status
+    default: op
+  chunkload.admin:
+    description: /chunkload clear и /chunkload reload
+    default: op
